@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 180" role="img" aria-labelledby="title desc">
+<title id="title">Test evidence chain</title><desc id="desc">A physical defect gives a modeled effect. A stimulus and measurement yield an observation. A limit or comparison turns that observation into a decision.</desc>
+<rect width="690" height="180" rx="16" fill="#102230"/>
+<g fill="#163744" stroke="#80ddda" stroke-width="2"><rect x="23" y="57" width="137" height="62" rx="8"/><rect x="191" y="57" width="144" height="62" rx="8"/><rect x="366" y="57" width="144" height="62" rx="8"/><rect x="541" y="57" width="126" height="62" rx="8"/></g>
+<path d="M165 87h20l-5-5m5 5-5 5M341 87h19l-5-5m5 5-5 5M516 87h19l-5-5m5 5-5 5" stroke="#ffd28a" fill="none" stroke-width="2"/>
+<g fill="#eaf9fa" text-anchor="middle" font-family="sans-serif" font-size="16"><text x="92" y="93">Physical defect</text><text x="263" y="93">Modeled effect</text><text x="438" y="93">Observation</text><text x="604" y="93">Decision</text><text x="345" y="154" font-size="14">Each arrow adds assumptions; keep them with the reported result.</text></g></svg>

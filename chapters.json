@@ -1,0 +1,117 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "1. Why electronic testing exists",
+    "part": "I. Testing foundations"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "2. From wafer probe to automated measurement",
+    "part": "I. Testing foundations"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "3. Counting cost, yield and escapes",
+    "part": "I. Testing foundations"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "4. Selecting faults that can be reasoned about",
+    "part": "I. Testing foundations"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "5. Simulating good and faulty responses",
+    "part": "II. Test methods"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "6. Measuring how hard a circuit is to test",
+    "part": "II. Test methods"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "7. Generating tests for combinational logic",
+    "part": "II. Test methods"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "8. Generating tests across clock cycles",
+    "part": "II. Test methods"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "9. Testing semiconductor memories",
+    "part": "II. Test methods"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10. Measuring Mixed-Signal Behavior with DSP",
+    "part": "II. Test methods"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11. Modeling Analog Defects and Selecting Stimuli",
+    "part": "II. Test methods"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12. Testing Whether Correct Values Arrive on Time",
+    "part": "II. Test methods"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13. Testing Quiescent Supply Current",
+    "part": "II. Test methods"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14. Making Internal Digital State Testable",
+    "part": "III. Designing for test"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15. Built-in self-test",
+    "part": "III. Designing for test"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16. Digital boundary scan",
+    "part": "III. Designing for test"
+  },
+  {
+    "file": "chapters/17.md",
+    "title": "17. Analog test access",
+    "part": "III. Designing for test"
+  },
+  {
+    "file": "chapters/18.md",
+    "title": "18. System testing and reusable cores",
+    "part": "III. Designing for test"
+  },
+  {
+    "file": "chapters/19.md",
+    "title": "19. Where electronic testing goes next",
+    "part": "III. Designing for test"
+  },
+  {
+    "file": "chapters/a.md",
+    "title": "Appendix A — Binary polynomials in signature analysis",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/b.md",
+    "title": "Appendix B — Picking polynomials for long register cycles",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/c.md",
+    "title": "Appendix C — Finding the right electronic test references",
+    "part": "Appendices"
+  }
+]
